@@ -37,6 +37,17 @@ Face authentication, student enrollment, lecture timetable and attendance manage
 
 [View Project — Private Repository](https://github.com/1231248393/face-detection-attendance)
 
+### 5. ZELQI AI
+An independent, all-purpose AI agent designed for web, desktop and mobile, with hybrid cloud and local AI processing.
+
+Planned capabilities include conversational assistance and memory, research and document workflows, coding support, browser automation with user approval, voice and vision, a local companion, and cross-device synchronization.
+
+**Architecture:** React, TypeScript, Vite, Tailwind CSS, PWA, Python, FastAPI, LangGraph, provider adapters, PostgreSQL (cloud), SQLite (local), REST/WebSocket, S3-compatible storage, Playwright and Tauri. Ollama is an optional local-model runtime.
+
+**Current stage:** Architecture and environment validation; implementation roadmap to follow. Features listed above are planned, not claims of completed functionality.
+
+[ZELQI AI repository setup in progress](https://github.com/1231248393)
+
 ## 🛠️ Technologies I Am Exploring
 
 - Programming: Python, JavaScript, TypeScript
