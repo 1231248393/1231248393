@@ -15,6 +15,18 @@ I enjoy identifying real-world problems, designing application logic, planning f
 - Run applications, test features and improve functionality.
 - Continuously learn programming and software engineering.
 
+## 🚀 Featured Project: ZELQI AI
+
+**ZELQI AI** is a planned independent AI agent for Web, Desktop and Mobile, using hybrid cloud and local AI processing.
+
+- **Project:** AI assistant with chat, research, documents, coding, voice and vision workflows.
+- **Planned stack:** React, TypeScript, Vite, Python, FastAPI, LangGraph, PostgreSQL, SQLite, and optional Ollama local models.
+- **Status:** Architecture and environment validation; features are planned, not yet represented as completed.
+
+**Repository status:** The public repository has not yet been created. This profile entry will link directly to it after creation.
+
+---
+
 ## 🚀 My Projects
 
 ### 1. EduLabX
