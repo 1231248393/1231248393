@@ -46,7 +46,7 @@ Planned capabilities include conversational assistance and memory, research and 
 
 **Current stage:** Architecture and environment validation; implementation roadmap to follow. Features listed above are planned, not claims of completed functionality.
 
-[ZELQI AI repository setup in progress](https://github.com/1231248393)
+Repository: public GitHub repository creation is pending; the project entry and roadmap will be linked here once the repository is available.
 
 ## 🛠️ Technologies I Am Exploring
 
